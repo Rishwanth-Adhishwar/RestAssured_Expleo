@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.tests.Header"/>
+      <class name="com.tests.GetUsingParam"/>
+      <class name="com.tests.CreateUser"/>
+      <class name="com.tests.Patch"/>
+      <class name="com.tests.Delete"/>
+      <class name="com.tests.GetUserData"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

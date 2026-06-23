@@ -1,0 +1,7 @@
+com\tests\ApiValidateDemo.class
+com\tests\GetUserData.class
+com\tests\Delete.class
+com\tests\Header.class
+com\tests\CreateUser.class
+com\tests\GetUsingParam.class
+com\tests\Patch.class
